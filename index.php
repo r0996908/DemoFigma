@@ -1,6 +1,7 @@
 <?php
 
-require_once __DIR__ . '/classes/Figma/shape.php';
+require_once __DIR__ . '/classes/Figma/iShape.php';
+require_once __DIR__ . '/classes/Figma/Shape.php';
 
 $shape = new Shape('red', 20, 30);
 ?>
@@ -12,6 +13,6 @@ $shape = new Shape('red', 20, 30);
     <title>Figma</title>
 </head>
 <body>
-    <?= $shape->render() ?>
+    <?= $shape->draw() ?>
 </body>
 </html>
