@@ -1,6 +1,6 @@
 <?php
 
-require_once __DIR__ . '/class/shape.php';
+require_once __DIR__ . '/classes/Figma/shape.php';
 
 $shape = new Shape('red', 20, 30);
 ?>
