@@ -2,9 +2,9 @@
 
 abstract class Shape implements iShape
 {
-    private string $color;
-    private int $x;
-    private int $y;
+    protected string $color;
+    protected int $x;
+    protected int $y;
 
     public function __construct(string $color, int $x, int $y)
     {
