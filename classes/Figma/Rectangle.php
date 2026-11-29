@@ -14,6 +14,16 @@ class Rectangle extends Shape
         parent::__construct($color, $x, $y);
     }
 
+    public function setWidth(int $width): void
+    {
+        $this->width = $width;
+    }
+
+    public function setHeight(int $height): void
+    {
+        $this->height = $height;
+    }
+
     public function draw(): string
     {
         $color = htmlspecialchars($this->color, ENT_QUOTES, 'UTF-8');

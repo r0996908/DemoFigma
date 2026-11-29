@@ -5,8 +5,10 @@ require_once __DIR__ . '/classes/Figma/Shape.php';
 require_once __DIR__ . '/classes/Figma/HasRotation.php';
 require_once __DIR__ . '/classes/Figma/Rectangle.php';
 
-$rectangle = new Rectangle('red', 20, 30, 120, 80);
-$rectangle->setRotation(25);
+$shape = new Rectangle('red', 20, 30, 120, 80);
+$shape->setWidth(120);
+$shape->setHeight(80);
+$shape->setRotation(25);
 ?>
 <!DOCTYPE html>
 <html lang="nl">
@@ -16,6 +18,6 @@ $rectangle->setRotation(25);
     <title>Figma</title>
 </head>
 <body>
-    <?= $rectangle->draw() ?>
+    <?= $shape->draw() ?>
 </body>
 </html>
