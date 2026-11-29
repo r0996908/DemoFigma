@@ -1,6 +1,6 @@
 <?php
 
-class Shape
+abstract class Shape implements iShape
 {
     private string $color;
     private int $x;
@@ -13,7 +13,7 @@ class Shape
         $this->y = $y;
     }
 
-    public function render(): string
+    public function draw(): string
     {
         $color = htmlspecialchars($this->color, ENT_QUOTES, 'UTF-8');
 
@@ -23,5 +23,16 @@ class Shape
             $this->y,
             $color
         );
+    }
+
+    public function setPosition(int $x, int $y): void
+    {
+        $this->x = $x;
+        $this->y = $y;
+    }
+
+    public function setColor(string $color): void
+    {
+        $this->color = $color;
     }
 }
